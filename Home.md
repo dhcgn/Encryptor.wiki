@@ -16,9 +16,11 @@
 * Display Password Entropy in Bits
 
 # Specs
-Algo: AES-256
-CipherMode: CBC
-Padding: PKCS7
-IV: RNGCryptoServiceProvider
-HMAC: HMACSHA512
-Key Derivation: PBKDF2 (500.000 Iterations)
+|            |                                 |
+|------------|---------------------------------|
+| Algo       | AES-256                         |
+| CipherMode | CBC                             |
+| Padding    | PKCS7                           |
+| IV         | RNGCryptoServiceProvider        |
+| HMAC       | HMACSHA512                      |
+| Key Derivation | PBKDF2 (500.000 Iterations) |
